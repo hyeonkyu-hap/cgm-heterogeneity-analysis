@@ -1,0 +1,181 @@
+Path	Area	Artifact keys (where registered)
+.gitignore	Shared or documentation	
+COVERAGE.md	Shared or documentation	
+R/Fig01__01_export_stored_reference_coordinates.R	Shared or documentation	
+R/Fig03C_Sup05EF__Response01_02_medication_distribution.R	Shared or documentation	Fig03C; Response01_02
+R/Fig04EFG_Sup06ABC__Response04_10__00_prepare_data.R	Shared or documentation	Fig04EFG; Sup06ABC; Sup08; TableS11; Response04_10; Response04_11
+R/Fig04EFG__Response04_10A__01_IGI_Matsuda_plane.R	Shared or documentation	Fig04EFG; Sup06ABC; Response04_10
+R/Fig04EFG__Response04_10A__02_IGI_Matsuda_statistics.R	Shared or documentation	Fig04EFG; Sup06ABC; Response04_10
+R/Response01_03__EA1c_OGTT_EHHR.R	Shared or documentation	Response01_03
+R/Response04_03__01_TIR_ablation_fit.R	Shared or documentation	Response04_03
+R/Response04_03__02_TIR_ablation_order.R	Shared or documentation	Response04_03
+R/Response04_03__03_ILR_fit.R	Shared or documentation	Response04_03
+R/Response04_03__04_ILR_order.R	Shared or documentation	Response04_03
+R/Response04_04__01_alternative_metrics_fit.R	Shared or documentation	Response04_04
+R/Response04_04__02_alternative_metrics_order.R	Shared or documentation	Response04_04
+R/Response04_04__03_parameter_grid.R	Shared or documentation	Response04_04
+R/Response04_04__04_selected_40_5_order.R	Shared or documentation	Response04_04
+R/Response04_04__05_export_information_matrices.R	Shared or documentation	Response04_04
+R/Response04_10__04_branch_physiology_GAM.R	Shared or documentation	Fig04EFG; Sup06ABC; Response04_10
+R/Response06_03__drug_naive_sensitivity.R	Shared or documentation	Response06_03
+R/Sup06ABC__Response04_10B__03_snap_graph_GAM.R	Shared or documentation	Fig04EFG; Sup06ABC; Response04_10
+R/Sup06ABC__Response04_10B__05_2D_GAM_models.R	Shared or documentation	Fig04EFG; Sup06ABC; Response04_10
+R/Sup08_TableS11__Response04_11_glycemic_coupling.R	Shared or documentation	Sup08; TableS11; Response04_11
+R/TableS04__Response04_07D_null_DDRTree.R	Shared or documentation	Response04_07
+R/common/publication_style.R	Shared or documentation	
+R/common/response410_panel_layout.R	Shared or documentation	
+README.md	Shared or documentation	
+SOURCE_INDEX.tsv	Shared or documentation	
+VALIDATION.txt	Shared or documentation	
+clinical/phenotype_models.py	Clinical	
+config/artifacts.json	Configuration	
+config/plot_style.json	Configuration	
+config/project.example.json	Configuration	
+engine/code/analyses/blocks.json	Shared or documentation	
+engine/code/analyses/medication_three_models.py	Shared or documentation	
+engine/code/analyses/response_1_4.py	Shared or documentation	Response01_04
+engine/code/analyses/response_3_2.py	Shared or documentation	Fig05; Response03_02
+engine/code/analyses/response_4_3.py	Shared or documentation	Response04_03
+engine/code/analyses/response_4_4.py	Shared or documentation	Response04_04
+engine/code/analyses/response_4_6.py	Shared or documentation	Response04_06
+engine/code/analyses/response_4_7.py	Shared or documentation	TableS04; Response04_07
+engine/code/analyses/response_4_9.py	Shared or documentation	Sup04BC; TableS10; Response04_09
+engine/code/analyses/response_6_4.py	Shared or documentation	S7_S8_Sup05DG; Response06_04
+engine/code/analyses/response_6_5.py	Shared or documentation	TableS09; Response06_05
+engine/code/analyses/response_6_6.py	Shared or documentation	Sup04A; Response06_06
+engine/code/analyses/shared_helpers.py	Shared or documentation	
+engine/code/cgm_revision/__init__.py	Shared or documentation	
+engine/code/cgm_revision/alternative.py	Shared or documentation	Response04_04
+engine/code/cgm_revision/comparators.py	Shared or documentation	Response04_13
+engine/code/cgm_revision/core.py	Shared or documentation	
+engine/code/cgm_revision/historical_cmc.py	Shared or documentation	
+engine/code/cgm_revision/pipeline.py	Shared or documentation	
+engine/code/cgm_revision/response413_scope.py	Shared or documentation	
+engine/code/cgm_revision/response49_plotting.py	Shared or documentation	
+longitudinal/paired_change.py	Longitudinal	
+longitudinal/run.py	Longitudinal	
+python/common/cgm_figure_updates_adjusted.py	Shared or documentation	
+python/common/cgm_figure_updates_scoped.py	Shared or documentation	
+python/common/cgm_summary_tables.py	Shared or documentation	
+python/common/cmc_ea1c_runner.py	Shared or documentation	
+python/common/cmc_policy.py	Shared or documentation	
+python/common/covariate_models.py	Shared or documentation	
+python/common/estimation_layout.py	Shared or documentation	
+python/common/export_s7s8.py	Shared or documentation	
+python/common/fig6b_coloring.py	Shared or documentation	
+python/common/fig7d_verified.py	Shared or documentation	
+python/common/fu_helpers.py	Shared or documentation	
+python/common/medication_panels.py	Shared or documentation	Sup05E; Sup05F; Response01_02
+python/common/panel_geometry.py	Shared or documentation	
+python/common/publication_style.py	Shared or documentation	
+python/common/ref_mean.py	Shared or documentation	
+python/common/remission_hba1c.py	Shared or documentation	
+python/common/reviewer_scope.py	Shared or documentation	
+python/common/run_lifecycle.py	Shared or documentation	
+python/common/source_helpers.py	Shared or documentation	
+python/common/source_settings.py	Shared or documentation	
+python/common/verified_followup.py	Shared or documentation	
+python/common/visibility_maps.py	Shared or documentation	Fig03D; Fig04A; Fig04C; Fig06D; Sup05C; Sup05E; FinalSup05A
+python/main/Fig01A_reference_phenotypes.py	Main figure	Fig01A
+python/main/Fig01B_raw_metric_boxplots.py	Main figure	Fig01B
+python/main/Fig01C_raw_metric_maps.py	Main figure	Fig01C
+python/main/Fig01D_reference_heatmap.py	Main figure	Fig01D
+python/main/Fig02A_eA1c_categories.py	Main figure	Fig02A
+python/main/Fig02B_eA1c_phenotype_proportions.py	Main figure	Fig02B
+python/main/Fig02C_reference_pseudotime.py	Main figure	Fig02C
+python/main/Fig02D_descriptive_metric_trends.py	Main figure	Fig02D
+python/main/Fig02E_pseudotime_boxplot.py	Main figure	Fig02E
+python/main/Fig02F_pseudotime_composition.py	Main figure	Fig02F
+python/main/Fig03B_CMC_projection.py	Main figure	Fig03B
+python/main/Fig03C_cohort_composition.py	Main figure	Fig03C
+python/main/Fig03D_CMC_raw_metric_maps.py	Main figure	Fig03D
+python/main/Fig03E_clinical_status_map.py	Main figure	Fig03E
+python/main/Fig03F_clinical_status_proportions.py	Main figure	Fig03F
+python/main/Fig04A_metabolic_maps.py	Main figure	Fig04A
+python/main/Fig04BD_robust_group_median_heatmaps.py	Main figure	Fig04BD
+python/main/Fig04C_body_composition_maps.py	Main figure	Fig04C
+python/main/Fig04EFG_IGI_Matsuda_plane.py	Main figure	Fig04EFG
+python/main/Fig05_ABC_DEF_GHI_adjusted_comparisons.py	Main figure	Fig05
+python/main/Fig06A_CMC_pseudotime.py	Main figure	Fig06A
+python/main/Fig06B_adjusted_clinical_curves.py	Main figure	Fig06B
+python/main/Fig06CEFG_adjusted_metabolic_curves.py	Main figure	Fig06CEFG
+python/main/Fig06D_branch_maps.py	Main figure	Fig06D
+python/main/Fig07B_longitudinal_projection.py	Main figure	Fig07B
+python/main/Fig07C_phenotype_transitions.py	Main figure	Fig07C
+python/main/Fig07E_remission_phenotype_proportions.py	Main figure	Fig07E
+python/main/fig06_metabolic_model.py	Main figure	Fig06CEFG
+python/main/redraw_current_maps.py	Main figure	
+python/reviewer/README.md	Reviewer response	
+python/reviewer/Response01_02_medication_distributions.py	Reviewer response	Response01_02
+python/reviewer/Response01_03_ea1c_versus_ogtt.py	Reviewer response	Response01_03
+python/reviewer/Response01_04_medication_adjustment.py	Reviewer response	Response01_04
+python/reviewer/Response03_02_adjusted_clinical_comparisons.py	Reviewer response	Response03_02
+python/reviewer/Response03_04_statin_LDL.py	Reviewer response	Response03_04
+python/reviewer/Response03_05_metric_clustering.py	Reviewer response	
+python/reviewer/Response04_03_tir_exclusion_and_ilr.py	Reviewer response	Response04_03
+python/reviewer/Response04_04_alternative_representative_metrics.py	Reviewer response	Response04_04
+python/reviewer/Response04_04_reference_redundancy.py	Reviewer response	
+python/reviewer/Response04_06A_evaluate.py	Reviewer response	
+python/reviewer/Response04_06A_fit.R	Reviewer response	
+python/reviewer/Response04_06B_evaluate.py	Reviewer response	
+python/reviewer/Response04_06B_order.R	Reviewer response	
+python/reviewer/Response04_06B_refit.R	Reviewer response	
+python/reviewer/Response04_06_ddrtree_dimensionality.py	Reviewer response	Response04_06
+python/reviewer/Response04_07_alternative_embeddings_gmm_and_null.py	Reviewer response	Response04_07
+python/reviewer/Response04_09_fit_independent_CMC.R	Reviewer response	
+python/reviewer/Response04_09_projection_support_and_independent_cmc.py	Reviewer response	Response04_09
+python/reviewer/Response04_10_igi_matsuda_plane_and_gam.py	Reviewer response	Response04_10
+python/reviewer/Response04_11_glycemic_mathematical_coupling.py	Reviewer response	Response04_11
+python/reviewer/Response04_13_seven_predictive_representations.py	Reviewer response	Response04_13
+python/reviewer/Response04_14_IGLU_metrics.R	Reviewer response	
+python/reviewer/Response06_03_drug_naive_sensitivity.py	Reviewer response	Response06_03
+python/reviewer/Response06_04_overall_comparisons.py	Reviewer response	Response06_04
+python/reviewer/Response06_05_within_phenotype_a1c.py	Reviewer response	Response06_05
+python/reviewer/Response06_06_continuous_ea1c.py	Reviewer response	Response06_06
+python/setup/session_bootstrap.py	Shared or documentation	
+python/setup/workbench.py	Shared or documentation	
+python/supplement/Sup03_dimensions.py	Supplementary figure	Sup03; TableS03; TableS04
+python/supplement/Sup04A_eA1c_map.py	Supplementary figure	Sup04A
+python/supplement/Sup04BC_independent_CMC.py	Supplementary figure	Sup04BC
+python/supplement/Sup05A_CMC_raw_boxplots.py	Supplementary figure	Sup05A
+python/supplement/Sup05A_no_recorded_medication_map.py	Supplementary figure	FinalSup05A
+python/supplement/Sup05B_CMC_CGM_heatmap.py	Supplementary figure	Sup05B
+python/supplement/Sup05C_clinical_maps.py	Supplementary figure	Sup05C
+python/supplement/Sup05E_medication_maps.py	Supplementary figure	Sup05E
+python/supplement/Sup05F_medication_prevalence.py	Supplementary figure	Sup05F
+python/supplement/Sup06ABC_metabolic_GAM.py	Supplementary figure	Sup06ABC
+python/supplement/Sup06DI_adjusted_comparisons.py	Supplementary figure	Sup06DI
+python/supplement/Sup07A_status_pseudotime.py	Supplementary figure	Sup07A
+python/supplement/Sup08_glycemic_adjustment.py	Supplementary figure	Sup08
+python/supplement/Sup09_branch_profiles.py	Supplementary figure	Sup09
+python/supplement/Sup10A_raw_paired_profiles.py	Supplementary figure	Sup10A
+python/supplement/Sup10BC_HbA1c_only.py	Supplementary figure	Sup10BC
+python/supplement/Sup10BD_HbA1c_sensitivity.py	Supplementary figure	Sup10BD
+python/supplement/Sup10B_HbA1c_only.py	Supplementary figure	Sup10B
+python/supplement/Sup10CEFG_ILR_longitudinal.py	Supplementary figure	Sup10CEFG
+python/supplement/Sup10C_HbA1c_only.py	Supplementary figure	Sup10C
+python/tables/Table01_source_needed.py	Tables	Table01
+python/tables/Table02_source_needed.py	Tables	Table02
+python/tables/Table03_source_needed.py	Tables	Table03
+python/tables/TableS01_source_needed.py	Tables	TableS01
+python/tables/TableS03_analysis.py	Tables	Sup03; TableS03
+python/tables/TableS04_analysis.py	Tables	TableS04
+python/tables/TableS05_source_needed.py	Tables	TableS05
+python/tables/TableS06_source_needed.py	Tables	TableS06
+python/tables/TableS07_S08_Sup05DG_two_versions.py	Tables	S7_S8_Sup05DG
+python/tables/TableS07_export.py	Tables	TableS07
+python/tables/TableS08_export.py	Tables	TableS08
+python/tables/TableS09_analysis.py	Tables	TableS09
+python/tables/TableS10_analysis.py	Tables	TableS10
+python/tables/TableS11_analysis.py	Tables	TableS11
+python/tables/s7_bundle/plot_style.py	Tables	S7_S8_Sup05DG
+python/tables/s7_bundle/prepare_two_versions.py	Tables	S7_S8_Sup05DG
+reference/README.md	Reference	
+reference/compute_iglu_metrics.R	Reference preprocessing	
+reference/reference_qc.py	Reference	
+requirements-R.txt	Shared or documentation	
+requirements-source.txt	Shared or documentation	
+requirements.txt	Shared or documentation	
+tests/smoke_test.py	Synthetic validation	
+tests/test_metric_clustering.py	Synthetic validation	
+tests/test_visibility.py	Synthetic validation	

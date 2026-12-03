@@ -1,0 +1,18 @@
+Packaging validation, 3 December 2026
+
+Both archives use the same analysis source tree. Archive integrity, Python
+syntax, JSON syntax, registered source paths and source index paths were
+checked. The package contains no study data, fitted objects, generated study
+outputs, or known workstation paths or credential patterns. Tables 2 and 3
+are byte-identical to the previous package. The Response 4-14 Shiny source
+is byte-identical to the newly supplied source and is included only once.
+
+Python 3.12.16: a synthetic four-domain metric-clustering test verified exact
+domain assignments, a PDF, a 600-dpi TIFF, and a membership CSV. A separate
+synthetic test verified all seven individually exported PDF/TIFF map pairs.
+The unchanged HC3/Holm/remission smoke test passed at the preceding release;
+it could not be rerun in the current environment (statsmodels not installed).
+
+The batch IGLU script preserves the supplier's metric definitions and output
+columns; file paths are now arguments. R/IGLU execution, live app deployment,
+and rerunning participant-level manuscript results were not verified.

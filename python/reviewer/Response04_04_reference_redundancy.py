@@ -4,13 +4,18 @@
 # In[ ]:
 
 
+import argparse
 from pathlib import Path
 import numpy as np
 import pandas as pd
 from sklearn.preprocessing import StandardScaler
 from sklearn.linear_model import LinearRegression
 
-REF_PATH = Path("C:/Users/moont/PAPER_CGM_heterogenity/0610_ref_all_metrics.csv")
+parser = argparse.ArgumentParser(description="Response 4-4: dimensionality, metric correlation, and VIF diagnostics.")
+parser.add_argument("ref_csv", type=Path, help="Authorized reference metric CSV")
+parser.add_argument("output_dir", type=Path)
+args = parser.parse_args()
+REF_PATH = args.ref_csv
 DROP_COLUMNS = ["id", "active_percent", "roc", "X0", "CVmean"]
 CANONICAL_8 = ["above_180", "HBGI", "below_70", "LBGI",
                "a70_to_180", "TITR", "CV", "MAGE"]
@@ -231,13 +236,12 @@ def draw_ref_comment_4_4(correlation_table, dimension_table, vif_table, n_ref):
 
 
 fig = draw_ref_comment_4_4(correlation_table, dimension_table, vif_table, len(raw))
-plt.show()
 
 
 # In[ ]:
 
 
-FIG_DIR = Path("C:/Users/moont/PAPER_CGM_heterogenity/revision response")
+FIG_DIR = args.output_dir
 FIG_DIR.mkdir(parents=True, exist_ok=True)
 tiff_path = FIG_DIR / "Reviewer_4_4_REF_recalculated.tiff"
 png_path = FIG_DIR / "Reviewer_4_4_REF_recalculated.png"

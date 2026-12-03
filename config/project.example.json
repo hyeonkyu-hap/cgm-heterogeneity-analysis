@@ -1,0 +1,56 @@
+{
+  "project_root": "data",
+  "output_root": "outputs/manuscript_runs",
+  "inputs": {
+    "cmc": "data/CMC_CGM.csv",
+    "ref": "data/ref/KP_CGM_REF.csv",
+    "ref_raw": "data/ref_raw/0528_kakao_cgm_summary_filtered_REVISED.csv",
+    "followup": "data/followup/CREDOK_current_raw_historical_mapping.csv",
+    "credo_ogtt": "data/credo_ogtt/CREDO_EMR_REMISSION.xlsx",
+    "figure_updates_module": "python/common/cgm_figure_updates_adjusted.py",
+    "newmetrics": "",
+    "saved_graph_rds": "",
+    "structural_raw": "data/structural_raw/ref_ddrtree_input_8vars.csv",
+    "structural_coordinates": "data/structural_coordinates/ddrtree_output.csv",
+    "structural_labels": "data/structural_labels/reference_labels_source.csv",
+    "dimension_statistics": "data/dimension_statistics/DDRTree_1D_to_4D_structural_metrics.csv",
+    "dimension_coordinates_dir": "data/dimension_coordinates_dir/dimension_comparison",
+    "embedding_statistics": "data/embedding_statistics/embedding_quality_metrics_common_7671.csv",
+    "table02_cmc": "data/CMC_CGM.csv",
+    "independent_cmc_dir": "data/independent_cmc_dir/CMC_archive_20260929_20261120_132308_844553",
+    "canonical_ref_rds": "data/canonical_ref_rds/cds_ncenter_80_gamma_10.rds"
+  },
+  "input_scales": {
+    "cmc": "raw",
+    "ref": "raw",
+    "followup": "raw"
+  },
+  "id_columns": {
+    "cmc": "ID",
+    "ref": "id",
+    "followup": "original_id"
+  },
+  "r_command": null,
+  "run_reference_refits": false,
+  "canonical_remission_column": "Remission_FBS_OGTT_calc",
+  "notes": "Paths are relative to the package root. Supply original study inputs. Never infer newest input or refit reference solely to fill missing assets.",
+  "kp_columns": {
+    "gender": "gender"
+  },
+  "reviewed_integration_version": "2026-11-20",
+  "cmc_mapping_provenance": {
+    "selection": "User-selected latest statin/eA1C file; exact ID-aligned mapping",
+    "source": "author_selected_CMC_mapping_source",
+    "source_sha256": "64202ee6a0b9598ab89c0931b541352d7926501e3f0e715c242c8dc50f490983",
+    "input_sha256": "bede1211663fb688dca484e6fe67b59ea4984286b36ce1db725283324afacac5",
+    "id_mapping_sha256": "f1626df91c6d7bd3e76934a3c58559f4eb88d13e63e0add9508d7771f12a8938",
+    "expected_counts": {
+      "SE": 27,
+      "EHHR": 77,
+      "MH": 109,
+      "HHV": 141,
+      "HLV": 478
+    }
+  },
+  "analysis_scope_version": "CMC_MINIMAL_MEDICATION_V4"
+}

@@ -1,0 +1,20 @@
+R 4.4.2 (reported); Monocle 2 environment needed for DDRTree. Exact versions must be recorded before release.
+
+Biobase
+DDRTree
+FNN
+data.table
+dplyr
+ggplot2
+iglu
+igraph
+lubridate
+mgcv
+monocle
+patchwork
+purrr
+readr
+scales
+shiny
+tibble
+tidyr

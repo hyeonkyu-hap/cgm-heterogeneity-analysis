@@ -4,7 +4,9 @@
 # In[ ]:
 
 
+import argparse
 import os
+from pathlib import Path
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
@@ -12,7 +14,11 @@ from scipy.spatial.distance import pdist
 from scipy.cluster.hierarchy import linkage, dendrogram, fcluster
 from matplotlib.lines import Line2D
 
-df_cgm_path = "C:/Users/moont/PAPER_CGM_heterogenity/0610_ref_all_metrics.csv"
+parser = argparse.ArgumentParser(description="Response 3-5: Ward dendrogram of reference CGM metrics.")
+parser.add_argument("ref_csv", type=Path, help="Authorized reference metric CSV")
+parser.add_argument("output_dir", type=Path)
+args = parser.parse_args()
+df_cgm_path = args.ref_csv
 df_cgm = pd.read_csv(df_cgm_path)
 
 metrics_data = df_cgm.drop(
@@ -38,9 +44,6 @@ print("Linkage matrix:", linkage_matrix.shape)
 
 # In[ ]:
 
-
-from scipy.cluster.hierarchy import fcluster
-from matplotlib.lines import Line2D
 
 # ----------------------------
 # 3) Four domains and colors
@@ -72,7 +75,7 @@ anchors = {
 }
 
 domain_colors = {
-    "Hyperglycemia": "#DC322F",
+    "Hyperglycemia": "#9B00FF",
     "Glycemic variability": "#E67E22",
     "Euglycemia": "#27AE60",
     "Hypoglycemia": "#2962FF",
@@ -151,7 +154,7 @@ ax.legend(handles=legend_handles, frameon=False, loc="upper right")
 
 fig.tight_layout()
 
-fig_dir = r"C:\Users\moont\PAPER_CGM_heterogenity\revision response"
+fig_dir = args.output_dir
 os.makedirs(fig_dir, exist_ok=True)
 out_path = os.path.join(fig_dir, "Reviewer_3_5_Figure_S2A_hierarchical_clustering.tif")
 # TIFF 저장
@@ -163,7 +166,6 @@ fig.savefig(pdf_path, format="pdf", bbox_inches="tight")
 
 print("Saved PDF:", pdf_path)
 
-plt.show()
 plt.close(fig)
 
 # Check the actual metric membership before updating Figure S2C.
@@ -171,24 +173,6 @@ membership = pd.DataFrame({
     "metric": metric_names,
     "domain": [domain_by_cluster[int(c)] for c in cluster_ids],
 })
+membership.to_csv(os.path.splitext(out_path)[0] + "_membership.csv", index=False)
 print(membership.groupby("domain")["metric"].apply(list).to_string())
 print("Saved:", out_path)
-
-
-# In[ ]:
-
-
-# ----------------------------
-# 4) Save
-# ----------------------------
-fig_dir = "C:/Users/moont/PAPER_CGM_heterogenity/Main_figures/0610_hierarchical_clustering_REF"
-os.makedirs(fig_dir, exist_ok=True)
-
-out_path = os.path.join(fig_dir, "hierarchical_clustering_of_ref_CGM_Metrics_REF.tif")
-fig.savefig(out_path, dpi=600, bbox_inches="tight")
-
-plt.show()
-plt.close(fig)
-
-print("Saved to:", out_path)
-

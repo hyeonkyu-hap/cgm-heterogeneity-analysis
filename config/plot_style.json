@@ -1,0 +1,136 @@
+{
+  "version": "2026-11-19-style-v2",
+  "font": {
+    "family": "DejaVu Sans",
+    "body": 9,
+    "title": 10,
+    "axis_label": 9,
+    "tick": 8,
+    "annotation": 8,
+    "legend": 8,
+    "panel_label": 12
+  },
+  "phenotype": {
+    "SE": "#66C2A5",
+    "EHHR": "#FC8D62",
+    "MH": "#8DA0CB",
+    "HHV": "#A6D854",
+    "HLV": "#E78AC3"
+  },
+  "visits": {
+    "V1": "#4C78A8",
+    "V2": "#F2C14E",
+    "V3": "#D65F5F"
+  },
+  "visit_markers": {
+    "V1": "o",
+    "V2": "s",
+    "V3": "^"
+  },
+  "clinical_status": {
+    "NGT": "#66C2A5",
+    "preDM": "#FC8D62",
+    "DM": "#8DA0CB"
+  },
+  "medication_use": {
+    "0": "#4C78A8",
+    "1": "#F28E2B"
+  },
+  "medication_count": {
+    "0": "#4C78A8",
+    "1": "#F28E2B",
+    "2": "#59A14F",
+    "3": "#E15759",
+    "4": "#B07AA1",
+    "5": "#9C755F"
+  },
+  "cohort": {
+    "REF": "#D3D3D3",
+    "CMC": "#4C78A8",
+    "CREDO-K": "#F2C14E"
+  },
+  "missing_color": "#BDBDBD",
+  "axes": {
+    "color": "#BDBDBD",
+    "linewidth": 1.8,
+    "grid_color": "#CCCCCC",
+    "grid_linewidth": 1.2
+  },
+  "violin": {
+    "width": 0.8,
+    "bw_adjust": 1.2,
+    "density_norm": "area",
+    "alpha": 0.65,
+    "edgecolor": "#595959",
+    "linewidth": 1.2,
+    "point_area": 6.25,
+    "point_alpha": 0.3,
+    "jitter": 0.1,
+    "median_linewidth": 2.4,
+    "median_halfwidth": 0.15,
+    "rotation": 90,
+    "panel_width": 2.5,
+    "panel_height": 2.7,
+    "lower_padding": 0.06,
+    "upper_padding": 0.25
+  },
+  "landscape": {
+    "point_area": 6.25,
+    "point_alpha": 0.65,
+    "background_area": 1.0,
+    "background_alpha": 0.4
+  },
+  "trend": {
+    "point_area": 3.125,
+    "point_alpha": 0.55,
+    "point_color": "#777777",
+    "line_color": "#E52420",
+    "line_width": 3.0,
+    "ci_alpha": 0.2,
+    "axes_color": "#000000"
+  },
+  "paired": {
+    "point_area": 31.25,
+    "point_alpha": 0.85,
+    "line_color": "#999999",
+    "line_width": 0.8,
+    "line_alpha": 0.5,
+    "summary_width": 2.4,
+    "summary_marker_size": 5.0
+  },
+  "forest": {
+    "point_size": 5.0,
+    "ci_width": 1.2,
+    "reference_width": 0.8
+  },
+  "bar": {
+    "edgecolor": "#000000",
+    "edgewidth": 0.6
+  },
+  "box": {
+    "linewidth": 0.9,
+    "median_linewidth": 1.8
+  },
+  "export": {
+    "dpi": 300,
+    "tiff_dpi": 600,
+    "facecolor": "white"
+  },
+  "notes": [
+    "Categorical palettes are keyed by meaning, never by visible category position.",
+    "Numeric colour limits, transformations, sample selection, tests and FDR families are not changed by this theme.",
+    "Only standalone figure panel letters are bold.",
+    "Reference/control greys and repeated-measure connecting lines are intentional."
+  ],
+  "geometry": {
+    "panel_mm": 60.0,
+    "definition": "physical coordinate area excluding axes labels, title and legend"
+  },
+  "_point_size_baseline": {
+    "landscape": 4.0,
+    "violin": 4.0,
+    "trend": 2.0,
+    "paired": 20.0
+  }
+}
+

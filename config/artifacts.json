@@ -1,0 +1,1930 @@
+[
+  {
+    "key": "Fig01A",
+    "title": "REF phenotype landscape",
+    "path": "python/main/Fig01A_reference_phenotypes.py",
+    "source_cells": [
+      24
+    ],
+    "inputs": [
+      "ref"
+    ],
+    "status": "source_available",
+    "note": "",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/main/Fig01A_reference_phenotypes.py"
+    ],
+    "aliases": [],
+    "response_sections": [],
+    "shared_execution_group": "Fig01A",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment."
+  },
+  {
+    "key": "Fig01B",
+    "title": "REF eight raw metrics / Tukey boxplots",
+    "path": "python/main/Fig01B_raw_metric_boxplots.py",
+    "source_cells": [
+      229
+    ],
+    "inputs": [
+      "ref"
+    ],
+    "status": "source_available",
+    "note": "",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/main/Fig01B_raw_metric_boxplots.py"
+    ],
+    "aliases": [],
+    "response_sections": [],
+    "shared_execution_group": "Fig01B",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment."
+  },
+  {
+    "key": "Fig01C",
+    "title": "REF raw metrics with log1p colour normalization",
+    "path": "python/main/Fig01C_raw_metric_maps.py",
+    "source_cells": [
+      424
+    ],
+    "inputs": [
+      "ref",
+      "ref_raw"
+    ],
+    "status": "source_available",
+    "note": "log1p는 색상 정규화에만 사용; 값/색상 막대는 원단위. percentile_ranges를 여기서 수정.",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/main/Fig01C_raw_metric_maps.py"
+    ],
+    "aliases": [],
+    "response_sections": [],
+    "shared_execution_group": "Fig01C",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment."
+  },
+  {
+    "key": "Fig01D",
+    "title": "REF phenotype CGM heatmap",
+    "path": "python/main/Fig01D_reference_heatmap.py",
+    "source_cells": [
+      216,
+      14
+    ],
+    "inputs": [
+      "ref"
+    ],
+    "status": "needs_method_review",
+    "note": "원본 helper는 군 평균의 군간 mean/SD 표준화. 현 범례의 overall cohort 표현과 대조 필요.",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/main/Fig01D_reference_heatmap.py"
+    ],
+    "aliases": [],
+    "response_sections": [],
+    "shared_execution_group": "Fig01D",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment."
+  },
+  {
+    "key": "Fig02A",
+    "title": "REF eA1c categories",
+    "path": "python/main/Fig02A_eA1c_categories.py",
+    "source_cells": [
+      44
+    ],
+    "inputs": [
+      "ref"
+    ],
+    "status": "source_available",
+    "note": "",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/main/Fig02A_eA1c_categories.py"
+    ],
+    "aliases": [],
+    "response_sections": [],
+    "shared_execution_group": "Fig02A",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment."
+  },
+  {
+    "key": "Fig02B",
+    "title": "Phenotype proportions by eA1c category",
+    "path": "python/main/Fig02B_eA1c_phenotype_proportions.py",
+    "source_cells": [
+      42
+    ],
+    "inputs": [
+      "ref"
+    ],
+    "status": "source_available",
+    "note": "",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/main/Fig02B_eA1c_phenotype_proportions.py"
+    ],
+    "aliases": [],
+    "response_sections": [],
+    "shared_execution_group": "Fig02B",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment."
+  },
+  {
+    "key": "Fig02C",
+    "title": "REF pseudotime landscape",
+    "path": "python/main/Fig02C_reference_pseudotime.py",
+    "source_cells": [
+      46
+    ],
+    "inputs": [
+      "ref"
+    ],
+    "status": "source_available",
+    "note": "",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/main/Fig02C_reference_pseudotime.py"
+    ],
+    "aliases": [],
+    "response_sections": [],
+    "shared_execution_group": "Fig02C",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment."
+  },
+  {
+    "key": "Fig02D",
+    "title": "Input metrics versus REF pseudotime",
+    "path": "python/main/Fig02D_descriptive_metric_trends.py",
+    "source_cells": [
+      232
+    ],
+    "inputs": [
+      "ref"
+    ],
+    "status": "source_available",
+    "note": "입력 지표와 유도 pseudotime의 기술적 연관; 독립 검증으로 해석하지 않음.",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/main/Fig02D_descriptive_metric_trends.py"
+    ],
+    "aliases": [],
+    "response_sections": [],
+    "shared_execution_group": "Fig02D",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment."
+  },
+  {
+    "key": "Fig02E",
+    "title": "Phenotype pseudotime distributions",
+    "path": "python/main/Fig02E_pseudotime_boxplot.py",
+    "source_cells": [
+      212
+    ],
+    "inputs": [
+      "ref"
+    ],
+    "status": "source_available",
+    "note": "",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/main/Fig02E_pseudotime_boxplot.py"
+    ],
+    "aliases": [],
+    "response_sections": [],
+    "shared_execution_group": "Fig02E",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment."
+  },
+  {
+    "key": "Fig02F",
+    "title": "Phenotype composition along pseudotime",
+    "path": "python/main/Fig02F_pseudotime_composition.py",
+    "source_cells": [
+      36
+    ],
+    "inputs": [
+      "ref"
+    ],
+    "status": "source_available",
+    "note": "",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/main/Fig02F_pseudotime_composition.py"
+    ],
+    "aliases": [],
+    "response_sections": [],
+    "shared_execution_group": "Fig02F",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment."
+  },
+  {
+    "key": "Fig03B",
+    "title": "CMC projection on fixed REF",
+    "path": "python/main/Fig03B_CMC_projection.py",
+    "source_cells": [
+      30,
+      32
+    ],
+    "inputs": [
+      "ref",
+      "cmc"
+    ],
+    "status": "source_available",
+    "note": "",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/main/Fig03B_CMC_projection.py"
+    ],
+    "aliases": [],
+    "response_sections": [],
+    "shared_execution_group": "Fig03B",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment."
+  },
+  {
+    "key": "Fig03C",
+    "title": "REF versus CMC phenotype composition",
+    "path": "python/main/Fig03C_cohort_composition.py",
+    "source_cells": [],
+    "inputs": [
+      "ref",
+      "cmc"
+    ],
+    "status": "source_available",
+    "note": "최종 PDF의 색상/백분율 막대는 R/Fig03C_Sup05EF__Response01_02_medication_distribution.R의 Figure1. notebook31은 이전 display-only 후보로 archive에 보존.",
+    "related": [
+      "Response01_02"
+    ],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/main/Fig03C_cohort_composition.py",
+      "R/Fig03C_Sup05EF__Response01_02_medication_distribution.R"
+    ],
+    "aliases": [],
+    "response_sections": [
+      "1-2"
+    ],
+    "shared_execution_group": "revision:1-2",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment."
+  },
+  {
+    "key": "Fig03D",
+    "title": "CMC raw CGM maps",
+    "path": "python/main/Fig03D_CMC_raw_metric_maps.py",
+    "source_cells": [
+      48
+    ],
+    "inputs": [
+      "ref",
+      "cmc"
+    ],
+    "status": "source_available",
+    "note": "",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/main/Fig03D_CMC_raw_metric_maps.py",
+      "python/common/visibility_maps.py"
+    ],
+    "aliases": [],
+    "response_sections": [],
+    "shared_execution_group": "Fig03D",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment."
+  },
+  {
+    "key": "Fig03E",
+    "title": "CMC clinical glycemic status",
+    "path": "python/main/Fig03E_clinical_status_map.py",
+    "source_cells": [
+      55,
+      56
+    ],
+    "inputs": [
+      "ref",
+      "cmc"
+    ],
+    "status": "source_available",
+    "note": "",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/main/Fig03E_clinical_status_map.py"
+    ],
+    "aliases": [],
+    "response_sections": [],
+    "shared_execution_group": "Fig03E",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment."
+  },
+  {
+    "key": "Fig03F",
+    "title": "CMC phenotype proportions by glycemic status",
+    "path": "python/main/Fig03F_clinical_status_proportions.py",
+    "source_cells": [
+      57,
+      59,
+      60,
+      61
+    ],
+    "inputs": [
+      "cmc"
+    ],
+    "status": "source_available",
+    "note": "원본 cell57의 설정뿐 아니라 cell59 집계와 cell61 그리기를 연결. 현재 PDF Fig3F (원본 파일명 FIG3E).",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/main/Fig03F_clinical_status_proportions.py"
+    ],
+    "aliases": [],
+    "response_sections": [],
+    "shared_execution_group": "Fig03F",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment."
+  },
+  {
+    "key": "Fig04A",
+    "title": "Metabolic indices on projected landscape",
+    "path": "python/main/Fig04A_metabolic_maps.py",
+    "source_cells": [
+      52
+    ],
+    "inputs": [
+      "ref",
+      "cmc"
+    ],
+    "status": "source_available",
+    "note": "",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/main/Fig04A_metabolic_maps.py",
+      "python/common/visibility_maps.py"
+    ],
+    "aliases": [],
+    "response_sections": [],
+    "shared_execution_group": "Fig04A",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment."
+  },
+  {
+    "key": "Fig04C",
+    "title": "Body composition on projected landscape",
+    "path": "python/main/Fig04C_body_composition_maps.py",
+    "source_cells": [
+      63,
+      64
+    ],
+    "inputs": [
+      "ref",
+      "cmc"
+    ],
+    "status": "source_available",
+    "note": "",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/main/Fig04C_body_composition_maps.py",
+      "python/common/visibility_maps.py"
+    ],
+    "aliases": [],
+    "response_sections": [],
+    "shared_execution_group": "Fig04C",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment."
+  },
+  {
+    "key": "Fig04BD",
+    "title": "Metabolic and body-composition robust heatmaps",
+    "path": "python/main/Fig04BD_robust_group_median_heatmaps.py",
+    "source_cells": [
+      208
+    ],
+    "inputs": [
+      "cmc"
+    ],
+    "status": "source_available",
+    "note": "(각 군 중앙값−5군 중앙값의 중앙값)/5군 중앙값 IQR; 각 군 동일 가중치; IQR=0 fallback 원본 유지. [CMC_MINIMAL_MEDICATION_V4] Patched CMC inference: Age/Sex/BMI; body composition Age/Sex only; no general medication adjustment. Descriptive maps and unrelated methods unchanged.",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/main/Fig04BD_robust_group_median_heatmaps.py"
+    ],
+    "aliases": [
+      "Fig04B",
+      "Fig04D"
+    ],
+    "response_sections": [],
+    "shared_execution_group": "Fig04BD",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment.",
+    "analysis_scope": "Patched CMC inference: Age/Sex/BMI; body composition Age/Sex only; no general medication adjustment. Descriptive maps and unrelated methods unchanged."
+  },
+  {
+    "key": "Fig04EFG",
+    "title": "IGI–Matsuda plane / adjusted centroids / DI",
+    "path": "python/main/Fig04EFG_IGI_Matsuda_plane.py",
+    "source_cells": [],
+    "inputs": [
+      "ref",
+      "cmc"
+    ],
+    "status": "source_available",
+    "note": "실제 편집: R/Fig04EFG__Response04_10A__01_IGI_Matsuda_plane.R 및 02 statistics. Shared reviewer execution; Fig4EFG and Sup6ABC are different analyses/panels, not aliases. [CMC_MINIMAL_MEDICATION_V4] Age/Sex/BMI-adjusted models; no medication adjustment; raw scatter retained",
+    "related": [
+      "Response04_10",
+      "Sup06ABC"
+    ],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/main/Fig04EFG_IGI_Matsuda_plane.py",
+      "R/Fig04EFG_Sup06ABC__Response04_10__00_prepare_data.R",
+      "R/Fig04EFG__Response04_10A__01_IGI_Matsuda_plane.R",
+      "R/Fig04EFG__Response04_10A__02_IGI_Matsuda_statistics.R",
+      "R/Response04_10__04_branch_physiology_GAM.R",
+      "R/Sup06ABC__Response04_10B__03_snap_graph_GAM.R",
+      "R/Sup06ABC__Response04_10B__05_2D_GAM_models.R"
+    ],
+    "aliases": [
+      "Fig04E",
+      "Fig04F",
+      "Fig04G"
+    ],
+    "response_sections": [
+      "4-10"
+    ],
+    "shared_execution_group": "revision:4-10",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment.",
+    "analysis_scope": "Age/Sex/BMI-adjusted models; no medication adjustment; raw scatter retained"
+  },
+  {
+    "key": "Fig05",
+    "title": "Adjusted pairwise phenotype comparisons A–I",
+    "path": "python/main/Fig05_ABC_DEF_GHI_adjusted_comparisons.py",
+    "source_cells": [
+      267,
+      268,
+      269,
+      270,
+      271,
+      272
+    ],
+    "inputs": [
+      "cmc"
+    ],
+    "status": "source_available",
+    "note": "원본 주석 Figure4/E–M은 현재 Fig5/A–I. 3 family×18 tests, bootstrap5000. 기존 검정/그림함수 유지. [CMC_MINIMAL_MEDICATION_V4] Patched CMC inference: Age/Sex/BMI; body composition Age/Sex only; no general medication adjustment. Descriptive maps and unrelated methods unchanged.",
+    "related": [
+      "Response03_02"
+    ],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/main/Fig05_ABC_DEF_GHI_adjusted_comparisons.py",
+      "engine/code/analyses/response_3_2.py"
+    ],
+    "aliases": [
+      "Fig05A",
+      "Fig05B",
+      "Fig05C",
+      "Fig05D",
+      "Fig05E",
+      "Fig05F",
+      "Fig05G",
+      "Fig05H",
+      "Fig05I"
+    ],
+    "response_sections": [
+      "3-2"
+    ],
+    "shared_execution_group": "Fig05",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment.",
+    "analysis_scope": "Patched CMC inference: Age/Sex/BMI; body composition Age/Sex only; no general medication adjustment. Descriptive maps and unrelated methods unchanged."
+  },
+  {
+    "key": "Fig06A",
+    "title": "CMC mapped pseudotime",
+    "path": "python/main/Fig06A_CMC_pseudotime.py",
+    "source_cells": [
+      76,
+      77
+    ],
+    "inputs": [
+      "ref",
+      "cmc"
+    ],
+    "status": "source_available",
+    "note": "",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/main/Fig06A_CMC_pseudotime.py"
+    ],
+    "aliases": [],
+    "response_sections": [],
+    "shared_execution_group": "Fig06A",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment."
+  },
+  {
+    "key": "Fig06B",
+    "title": "Adjusted clinical curves",
+    "path": "python/main/Fig06B_adjusted_clinical_curves.py",
+    "source_cells": [
+      419
+    ],
+    "inputs": [
+      "cmc",
+      "figure_updates_module"
+    ],
+    "status": "external_module_connected",
+    "note": "Original notebook external module found and linked; run plot_fig6b with current qobs. Runtime/output verification pending. [CMC_MINIMAL_MEDICATION_V4] Patched CMC inference: Age/Sex/BMI; body composition Age/Sex only; no general medication adjustment. Descriptive maps and unrelated methods unchanged.",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/main/Fig06B_adjusted_clinical_curves.py"
+    ],
+    "aliases": [],
+    "response_sections": [],
+    "shared_execution_group": "Fig06B",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment.",
+    "analysis_scope": "Patched CMC inference: Age/Sex/BMI; body composition Age/Sex only; no general medication adjustment. Descriptive maps and unrelated methods unchanged."
+  },
+  {
+    "key": "Fig06CEFG",
+    "title": "Adjusted metabolic spline curves and shared BH families",
+    "path": "python/main/Fig06CEFG_adjusted_metabolic_curves.py",
+    "source_cells": [
+      434
+    ],
+    "inputs": [
+      "cmc"
+    ],
+    "status": "recent_redraw_connected",
+    "note": "Uses the approved current clinical snapshot. Age, sex and BMI adjusted HC3 spline model; available recorded values are retained.",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/main/Fig06CEFG_adjusted_metabolic_curves.py",
+      "python/main/fig06_metabolic_model.py"
+    ],
+    "aliases": [
+      "Fig06C",
+      "Fig06E",
+      "Fig06F",
+      "Fig06G"
+    ],
+    "response_sections": [],
+    "shared_execution_group": "Fig06CEFG",
+    "verification": "Exact AST match to the recent redraw fitting functions, except the separately authorized HOMA exclusion. Not a claim of reproduction of an earlier historical implementation.",
+    "analysis_scope": "Patched CMC inference: Age/Sex/BMI; body composition Age/Sex only; no general medication adjustment. Descriptive maps and unrelated methods unchanged."
+  },
+  {
+    "key": "Fig06D",
+    "title": "Three branch pseudotime maps",
+    "path": "python/main/Fig06D_branch_maps.py",
+    "source_cells": [
+      95,
+      96
+    ],
+    "inputs": [
+      "cmc",
+      "ref"
+    ],
+    "status": "source_available",
+    "note": "현재 snapshot의 저장된 branch_*_pt_norm 사용; 새 branch/root 추정 없음.",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/main/Fig06D_branch_maps.py",
+      "python/common/visibility_maps.py"
+    ],
+    "aliases": [],
+    "response_sections": [],
+    "shared_execution_group": "Fig06D",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment."
+  },
+  {
+    "key": "Fig07B",
+    "title": "CREDO-K visits on fixed REF",
+    "path": "python/main/Fig07B_longitudinal_projection.py",
+    "source_cells": [
+      124,
+      148
+    ],
+    "inputs": [],
+    "status": "external_runtime",
+    "note": "Author-selected original CREDO-K workflow is in notebooks/03_CREDOK_original.ipynb. FBS AND OGTT definition; original Wilcoxon calls retained. The newer HbA1c-specific Session route is not used.",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [],
+    "aliases": [],
+    "response_sections": [],
+    "shared_execution_group": "Fig07B",
+    "verification": "Original source preserved; full numerical reproduction not established in this packaging environment."
+  },
+  {
+    "key": "Fig07C",
+    "title": "Phenotype transition alluvial",
+    "path": "python/main/Fig07C_phenotype_transitions.py",
+    "source_cells": [
+      157
+    ],
+    "inputs": [],
+    "status": "external_runtime",
+    "note": "Author-selected original CREDO-K workflow is in notebooks/03_CREDOK_original.ipynb. FBS AND OGTT definition; original Wilcoxon calls retained. The newer HbA1c-specific Session route is not used.",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [],
+    "aliases": [],
+    "response_sections": [],
+    "shared_execution_group": "Fig07C",
+    "verification": "Original source preserved; full numerical reproduction not established in this packaging environment."
+  },
+  {
+    "key": "Fig07E",
+    "title": "FBS/OGTT-defined remission-stratified phenotype proportions",
+    "path": "python/main/Fig07E_remission_phenotype_proportions.py",
+    "source_cells": [
+      163
+    ],
+    "inputs": [],
+    "status": "external_runtime",
+    "note": "Author-selected original CREDO-K workflow is in notebooks/03_CREDOK_original.ipynb. FBS AND OGTT definition; original Wilcoxon calls retained. The newer HbA1c-specific Session route is not used.",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [],
+    "aliases": [],
+    "response_sections": [],
+    "shared_execution_group": "Fig07E",
+    "verification": "Original source preserved; full numerical reproduction not established in this packaging environment.",
+    "input_alternatives": []
+  },
+  {
+    "key": "Sup03",
+    "title": "DDRTree dimension information preservation",
+    "path": "python/supplement/Sup03_dimensions.py",
+    "source_cells": [
+      363
+    ],
+    "inputs": [],
+    "status": "source_connected_inputs_required",
+    "note": "Response Figure 4-6A / Response Table 4-6와 같은 구조보존 결과(k=15). exact 결과 CSV로 재출력 가능. 없으면 원래 전처리 입력+저장 1–4D 좌표 필요. CMC/R/CDS 불필요.",
+    "related": [
+      "TableS03",
+      "Response04_06"
+    ],
+    "owner": "사용자 담당",
+    "implementation_paths": [
+      "python/supplement/Sup03_dimensions.py",
+      "python/tables/TableS03_analysis.py"
+    ],
+    "aliases": [
+      "Response04_06A"
+    ],
+    "input_alternatives": [
+      [
+        "dimension_statistics"
+      ],
+      [
+        "structural_raw",
+        "structural_coordinates",
+        "structural_labels",
+        "dimension_coordinates_dir"
+      ]
+    ],
+    "response_sections": [
+      "4-6A"
+    ],
+    "shared_execution_group": "Sup03",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment."
+  },
+  {
+    "key": "Sup04A",
+    "title": "Continuous eA1c map (Response 6-6)",
+    "path": "python/supplement/Sup04A_eA1c_map.py",
+    "source_cells": [
+      302,
+      303
+    ],
+    "inputs": [
+      "ref"
+    ],
+    "status": "source_available",
+    "note": "Original Response 6-6 drawing; direct REF input; PDF/TIFF and inline display.",
+    "related": [
+      "Response06_06"
+    ],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/supplement/Sup04A_eA1c_map.py",
+      "engine/code/analyses/response_6_6.py"
+    ],
+    "aliases": [],
+    "response_sections": [
+      "6-6"
+    ],
+    "shared_execution_group": "Sup04A",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment."
+  },
+  {
+    "key": "Sup04BC",
+    "title": "Independent CMC versus projection",
+    "path": "python/supplement/Sup04BC_independent_CMC.py",
+    "source_cells": [],
+    "inputs": [
+      "ref",
+      "cmc",
+      "independent_cmc_dir"
+    ],
+    "status": "historical_inputs_required",
+    "note": "User-selected 20260929 archived coordinates; ID/8-feature verification required; no refit. Original generation marker retained in provenance.",
+    "related": [
+      "TableS10",
+      "Response04_09"
+    ],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/supplement/Sup04BC_independent_CMC.py",
+      "engine/code/analyses/response_4_9.py"
+    ],
+    "aliases": [],
+    "response_sections": [
+      "4-9"
+    ],
+    "shared_execution_group": "revision:4-9",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment."
+  },
+  {
+    "key": "Sup05A",
+    "title": "CMC raw CGM boxplots",
+    "path": "python/supplement/Sup05A_CMC_raw_boxplots.py",
+    "source_cells": [
+      223
+    ],
+    "inputs": [
+      "cmc"
+    ],
+    "status": "source_available",
+    "note": "원본 FigS3A는 현재 Sup5A. [CMC_MINIMAL_MEDICATION_V4] Patched CMC inference: Age/Sex/BMI; body composition Age/Sex only; no general medication adjustment. Descriptive maps and unrelated methods unchanged.",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/supplement/Sup05A_CMC_raw_boxplots.py"
+    ],
+    "aliases": [],
+    "response_sections": [],
+    "shared_execution_group": "Sup05A",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment.",
+    "analysis_scope": "Patched CMC inference: Age/Sex/BMI; body composition Age/Sex only; no general medication adjustment. Descriptive maps and unrelated methods unchanged."
+  },
+  {
+    "key": "Sup05B",
+    "title": "CMC CGM phenotype heatmap",
+    "path": "python/supplement/Sup05B_CMC_CGM_heatmap.py",
+    "source_cells": [
+      50
+    ],
+    "inputs": [
+      "cmc"
+    ],
+    "status": "needs_method_review",
+    "note": "Fig1D와 같은 mean/SD 군요약 helper. 공통 함수 편집 시 두 그림 동시 영향.",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/supplement/Sup05B_CMC_CGM_heatmap.py"
+    ],
+    "aliases": [],
+    "response_sections": [],
+    "shared_execution_group": "Sup05B",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment."
+  },
+  {
+    "key": "Sup05C",
+    "title": "CMC clinical landscape maps",
+    "path": "python/supplement/Sup05C_clinical_maps.py",
+    "source_cells": [
+      53
+    ],
+    "inputs": [
+      "ref",
+      "cmc"
+    ],
+    "status": "source_available",
+    "note": "",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/supplement/Sup05C_clinical_maps.py",
+      "python/common/visibility_maps.py"
+    ],
+    "aliases": [],
+    "response_sections": [],
+    "shared_execution_group": "Sup05C",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment."
+  },
+  {
+    "key": "Sup05E",
+    "title": "Medication use maps",
+    "path": "python/supplement/Sup05E_medication_maps.py",
+    "source_cells": [
+      54
+    ],
+    "inputs": [
+      "cmc",
+      "ref"
+    ],
+    "status": "source_available",
+    "note": "Dedicated descriptive map/bar panel; shared with Response1-2. Counts from current CMC; no P/q displayed.",
+    "related": [
+      "Response01_02"
+    ],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/supplement/Sup05E_medication_maps.py",
+      "python/common/medication_panels.py",
+      "python/common/visibility_maps.py"
+    ],
+    "aliases": [],
+    "response_sections": [
+      "1-2"
+    ],
+    "shared_execution_group": "revision:1-2",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment.",
+    "include_response_outputs": false
+  },
+  {
+    "key": "S7_S8_Sup05DG",
+    "title": "S7/S8 and S5D/G, descriptive and medication-included variants",
+    "path": "python/tables/TableS07_S08_Sup05DG_two_versions.py",
+    "source_cells": [],
+    "inputs": [
+      "cmc"
+    ],
+    "status": "checked_current_data",
+    "note": "29-test/30-test 버전을 별도 출력. S7 요약값/P/q와 S5D/G의 연결을 동일 객체에서 계산. [CMC_MINIMAL_MEDICATION_V4] Patched CMC inference: Age/Sex/BMI; body composition Age/Sex only; no general medication adjustment. Descriptive maps and unrelated methods unchanged.",
+    "related": [
+      "TableS07",
+      "TableS08",
+      "Sup05D",
+      "Sup05G",
+      "Response06_04"
+    ],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/tables/TableS07_S08_Sup05DG_two_versions.py",
+      "python/tables/s7_bundle/prepare_two_versions.py",
+      "python/tables/s7_bundle/plot_style.py",
+      "engine/code/analyses/response_6_4.py"
+    ],
+    "aliases": [
+      "Sup05D",
+      "Sup05G"
+    ],
+    "response_sections": [
+      "6-4"
+    ],
+    "shared_execution_group": "S7_S8_Sup05DG",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment.",
+    "analysis_scope": "Patched CMC inference: Age/Sex/BMI; body composition Age/Sex only; no general medication adjustment. Descriptive maps and unrelated methods unchanged."
+  },
+  {
+    "key": "Sup05F",
+    "title": "Medication prevalence bars",
+    "path": "python/supplement/Sup05F_medication_prevalence.py",
+    "source_cells": [],
+    "inputs": [
+      "cmc"
+    ],
+    "status": "source_available",
+    "note": "Dedicated descriptive map/bar panel; shared with Response1-2. Counts from current CMC; no P/q displayed.",
+    "related": [
+      "Response01_02"
+    ],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/supplement/Sup05F_medication_prevalence.py",
+      "python/common/medication_panels.py"
+    ],
+    "aliases": [],
+    "response_sections": [
+      "1-2"
+    ],
+    "shared_execution_group": "revision:1-2",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment.",
+    "include_response_outputs": false
+  },
+  {
+    "key": "Sup06ABC",
+    "title": "Adjusted 2D metabolic GAM surfaces",
+    "path": "python/supplement/Sup06ABC_metabolic_GAM.py",
+    "source_cells": [],
+    "inputs": [
+      "ref",
+      "cmc"
+    ],
+    "status": "source_available",
+    "note": "기존 R GAM. Fig6 natural cubic spline과 다른 분석. 중복 실행은 Session cache로 방지. Shared reviewer execution; Fig4EFG and Sup6ABC are different analyses/panels, not aliases. [CMC_MINIMAL_MEDICATION_V4] Age/Sex/BMI-adjusted models; no medication adjustment; raw scatter retained",
+    "related": [
+      "Fig04EFG",
+      "Response04_10"
+    ],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/supplement/Sup06ABC_metabolic_GAM.py",
+      "R/Fig04EFG_Sup06ABC__Response04_10__00_prepare_data.R",
+      "R/Fig04EFG__Response04_10A__01_IGI_Matsuda_plane.R",
+      "R/Fig04EFG__Response04_10A__02_IGI_Matsuda_statistics.R",
+      "R/Response04_10__04_branch_physiology_GAM.R",
+      "R/Sup06ABC__Response04_10B__03_snap_graph_GAM.R",
+      "R/Sup06ABC__Response04_10B__05_2D_GAM_models.R"
+    ],
+    "aliases": [
+      "Sup06A",
+      "Sup06B",
+      "Sup06C"
+    ],
+    "response_sections": [
+      "4-10"
+    ],
+    "shared_execution_group": "revision:4-10",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment.",
+    "analysis_scope": "Age/Sex/BMI-adjusted models; no medication adjustment; raw scatter retained"
+  },
+  {
+    "key": "Sup06DI",
+    "title": "Additional adjusted phenotype comparisons",
+    "path": "python/supplement/Sup06DI_adjusted_comparisons.py",
+    "source_cells": [
+      414,
+      416
+    ],
+    "inputs": [
+      "cmc",
+      "figure_updates_module"
+    ],
+    "status": "source_available",
+    "note": "Sup6D는 TC/HDL/SysBP/DiaBP/AST/DM_Duration만 표시. 원래 36/18-test BH 통계는 보존. [CMC_MINIMAL_MEDICATION_V4] Patched CMC inference: Age/Sex/BMI; body composition Age/Sex only; no general medication adjustment. Descriptive maps and unrelated methods unchanged.",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/supplement/Sup06DI_adjusted_comparisons.py"
+    ],
+    "aliases": [
+      "Sup06D",
+      "Sup06E",
+      "Sup06F",
+      "Sup06G",
+      "Sup06H",
+      "Sup06I"
+    ],
+    "response_sections": [],
+    "shared_execution_group": "Sup06DI",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment.",
+    "analysis_scope": "Patched CMC inference: Age/Sex/BMI; body composition Age/Sex only; no general medication adjustment. Descriptive maps and unrelated methods unchanged."
+  },
+  {
+    "key": "Sup07A",
+    "title": "Pseudotime by clinical status",
+    "path": "python/supplement/Sup07A_status_pseudotime.py",
+    "source_cells": [
+      79,
+      80
+    ],
+    "inputs": [
+      "ref",
+      "cmc"
+    ],
+    "status": "source_available",
+    "note": "",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/supplement/Sup07A_status_pseudotime.py"
+    ],
+    "aliases": [],
+    "response_sections": [],
+    "shared_execution_group": "Sup07A",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment."
+  },
+  {
+    "key": "Sup08",
+    "title": "Glycemic exposure adjustment sensitivity",
+    "path": "python/supplement/Sup08_glycemic_adjustment.py",
+    "source_cells": [],
+    "inputs": [
+      "ref",
+      "cmc"
+    ],
+    "status": "source_available",
+    "note": " [CMC_MINIMAL_MEDICATION_V4] Original clinical/medication plus glycemic-coupling sensitivity retained",
+    "related": [
+      "TableS11",
+      "Response04_11"
+    ],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/supplement/Sup08_glycemic_adjustment.py",
+      "R/Sup08_TableS11__Response04_11_glycemic_coupling.R",
+      "R/Fig04EFG_Sup06ABC__Response04_10__00_prepare_data.R"
+    ],
+    "aliases": [],
+    "response_sections": [
+      "4-11"
+    ],
+    "shared_execution_group": "revision:4-11",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment.",
+    "analysis_scope": "Original clinical/medication plus glycemic-coupling sensitivity retained"
+  },
+  {
+    "key": "Sup09",
+    "title": "Three-path CGM/clinical/body profiles",
+    "path": "python/supplement/Sup09_branch_profiles.py",
+    "source_cells": [
+      97,
+      233
+    ],
+    "inputs": [
+      "cmc"
+    ],
+    "status": "partial_source",
+    "note": "여기서는 raw CGM 기술적 곡선만 연결. 최신 임상·체성분 adjusted 곡선 원본 필요; cell98/100은 archive에 보존.",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/supplement/Sup09_branch_profiles.py"
+    ],
+    "aliases": [],
+    "response_sections": [],
+    "shared_execution_group": "Sup09",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment."
+  },
+  {
+    "key": "Sup10A",
+    "title": "Raw CGM paired profiles with original styling",
+    "path": "python/supplement/Sup10A_raw_paired_profiles.py",
+    "source_cells": [
+      431,
+      432
+    ],
+    "inputs": [],
+    "status": "external_runtime",
+    "note": "Author-selected original CREDO-K workflow is in notebooks/03_CREDOK_original.ipynb. FBS AND OGTT definition; original Wilcoxon calls retained. The newer HbA1c-specific Session route is not used.",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [],
+    "aliases": [],
+    "response_sections": [],
+    "shared_execution_group": "Sup10A",
+    "verification": "Original source preserved; full numerical reproduction not established in this packaging environment."
+  },
+  {
+    "key": "Sup10BD",
+    "title": "FBS/OGTT-defined sensitivity",
+    "path": "python/supplement/Sup10BD_HbA1c_sensitivity.py",
+    "source_cells": [
+      168,
+      170,
+      171
+    ],
+    "inputs": [],
+    "status": "external_runtime",
+    "note": "Author-selected original CREDO-K workflow is in notebooks/03_CREDOK_original.ipynb. FBS AND OGTT definition; original Wilcoxon calls retained. The newer HbA1c-specific Session route is not used.",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [],
+    "aliases": [
+      "Sup10D"
+    ],
+    "response_sections": [],
+    "shared_execution_group": "Sup10BD",
+    "verification": "Original source preserved; full numerical reproduction not established in this packaging environment."
+  },
+  {
+    "key": "Sup10CEFG",
+    "title": "ILR CREDO-K longitudinal sensitivity",
+    "path": "python/supplement/Sup10CEFG_ILR_longitudinal.py",
+    "source_cells": [
+      327
+    ],
+    "inputs": [],
+    "status": "external_runtime",
+    "note": "Author-selected original CREDO-K workflow is in notebooks/03_CREDOK_original.ipynb. FBS AND OGTT definition; original Wilcoxon calls retained. The newer HbA1c-specific Session route is not used.",
+    "related": [
+      "Response04_03"
+    ],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [],
+    "aliases": [
+      "Sup10E",
+      "Sup10F",
+      "Sup10G"
+    ],
+    "response_sections": [],
+    "shared_execution_group": "Sup10CEFG",
+    "verification": "Original source preserved; full numerical reproduction not established in this packaging environment."
+  },
+  {
+    "key": "Table01",
+    "title": "KP-CGM baseline: number, gender (1 male / 2 female), age, BMI",
+    "path": "python/tables/Table01_source_needed.py",
+    "source_cells": [],
+    "inputs": [
+      "kp"
+    ],
+    "status": "implemented_from_user_specification",
+    "note": "KP_CGM 원자료; inputs.kp 지정 시 우선, 미지정 시 inputs.ref. 실제 KP CSV는 이번 환경에 없어 원자료 수치 재현은 미검증.",
+    "related": [],
+    "owner": "사용자 담당",
+    "implementation_paths": [
+      "python/tables/Table01_source_needed.py"
+    ],
+    "aliases": [],
+    "response_sections": [],
+    "shared_execution_group": "Table01",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment."
+  },
+  {
+    "key": "TableS01",
+    "title": "Eight selected raw CGM metrics in KP-CGM (mean ± SD)",
+    "path": "python/tables/TableS01_source_needed.py",
+    "source_cells": [],
+    "inputs": [
+      "kp"
+    ],
+    "status": "implemented_from_user_specification",
+    "note": "KP_CGM 원자료; inputs.kp 지정 시 우선, 미지정 시 inputs.ref. 실제 KP CSV는 이번 환경에 없어 원자료 수치 재현은 미검증. 38개 지표가 아님. 사용자 지시에 따라 8개; Word의 추가 GMI 행은 별도 확인.",
+    "related": [],
+    "owner": "사용자 담당",
+    "implementation_paths": [
+      "python/tables/TableS01_source_needed.py"
+    ],
+    "aliases": [],
+    "response_sections": [],
+    "shared_execution_group": "TableS01",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment."
+  },
+  {
+    "key": "TableS05",
+    "title": "CMC CGM metrics by glycemic status",
+    "path": "python/tables/TableS05_source_needed.py",
+    "source_cells": [],
+    "inputs": [
+      "cmc"
+    ],
+    "status": "source_available",
+    "note": "Word 범례에 맞춘 raw CGM 9지표: mean±SD, one-way ANOVA. 실제 설정된 CMC 입력 사용. [CMC_MINIMAL_MEDICATION_V4] Patched CMC inference: Age/Sex/BMI; body composition Age/Sex only; no general medication adjustment. Descriptive maps and unrelated methods unchanged.",
+    "related": [],
+    "owner": "담당 확인 필요",
+    "implementation_paths": [
+      "python/tables/TableS05_source_needed.py"
+    ],
+    "aliases": [],
+    "response_sections": [],
+    "shared_execution_group": "TableS05",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment.",
+    "analysis_scope": "Patched CMC inference: Age/Sex/BMI; body composition Age/Sex only; no general medication adjustment. Descriptive maps and unrelated methods unchanged."
+  },
+  {
+    "key": "TableS06",
+    "title": "CMC CGM metrics by phenotype",
+    "path": "python/tables/TableS06_source_needed.py",
+    "source_cells": [],
+    "inputs": [
+      "cmc"
+    ],
+    "status": "source_available",
+    "note": "Word 범례에 맞춘 raw CGM 9지표: mean±SD, one-way ANOVA. 실제 설정된 CMC 입력 사용. [CMC_MINIMAL_MEDICATION_V4] Patched CMC inference: Age/Sex/BMI; body composition Age/Sex only; no general medication adjustment. Descriptive maps and unrelated methods unchanged.",
+    "related": [],
+    "owner": "담당 확인 필요",
+    "implementation_paths": [
+      "python/tables/TableS06_source_needed.py"
+    ],
+    "aliases": [],
+    "response_sections": [],
+    "shared_execution_group": "TableS06",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment.",
+    "analysis_scope": "Patched CMC inference: Age/Sex/BMI; body composition Age/Sex only; no general medication adjustment. Descriptive maps and unrelated methods unchanged."
+  },
+  {
+    "key": "TableS03",
+    "title": "Preservation of the original eight-dimensional CGM feature structure across DDRTree dimensionalities",
+    "path": "python/tables/TableS03_analysis.py",
+    "source_cells": [],
+    "inputs": [],
+    "status": "source_connected_inputs_required",
+    "note": "Response Figure 4-6A / Response Table 4-6와 같은 구조보존 결과(k=15). exact 결과 CSV로 재출력 가능. 없으면 원래 전처리 입력+저장 1–4D 좌표 필요. CMC/R/CDS 불필요.",
+    "related": [
+      "Response4_6"
+    ],
+    "owner": "사용자 담당",
+    "implementation_paths": [
+      "python/tables/TableS03_analysis.py",
+      "python/supplement/Sup03_dimensions.py"
+    ],
+    "aliases": [
+      "Response4_6"
+    ],
+    "input_alternatives": [
+      [
+        "dimension_statistics"
+      ],
+      [
+        "structural_raw",
+        "structural_coordinates",
+        "structural_labels",
+        "dimension_coordinates_dir"
+      ]
+    ],
+    "response_sections": [
+      "4-6A"
+    ],
+    "shared_execution_group": "Sup03",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment."
+  },
+  {
+    "key": "TableS04",
+    "title": "Preservation of the original eight-dimensional CGM structure across alternative low-dimensional representations",
+    "path": "python/tables/TableS04_analysis.py",
+    "source_cells": [
+      378,
+      379,
+      380,
+      381,
+      382,
+      384,
+      385
+    ],
+    "inputs": [],
+    "status": "source_connected_inputs_required",
+    "note": "Response Table 4-7: PCA/Isomap/DDRTree/Diffusion Map/UMAP의 k=15 결과만 출력. GMM/null simulation은 별도 Response04_07 실행에 유지.",
+    "related": [
+      "Response4_7"
+    ],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/tables/TableS04_analysis.py",
+      "python/supplement/Sup03_dimensions.py",
+      "engine/code/analyses/response_4_7.py"
+    ],
+    "aliases": [
+      "Response4_7"
+    ],
+    "input_alternatives": [
+      [
+        "embedding_statistics"
+      ],
+      [
+        "structural_raw",
+        "structural_coordinates",
+        "structural_labels"
+      ]
+    ],
+    "response_sections": [
+      "4-7 table"
+    ],
+    "shared_execution_group": "TableS04",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment."
+  },
+  {
+    "key": "TableS09",
+    "title": "Within-phenotype CGM-derived eA1c strata",
+    "path": "python/tables/TableS09_analysis.py",
+    "source_cells": [],
+    "inputs": [
+      "cmc"
+    ],
+    "status": "source_available",
+    "note": "현재 Session.root의 CMC-only 6-5 코드를 직접 실행; 저장된 eA1C 사용, REF 수식 검증 없음. [CMC_MINIMAL_MEDICATION_V4] Patched CMC inference: Age/Sex/BMI; body composition Age/Sex only; no general medication adjustment. Descriptive maps and unrelated methods unchanged.",
+    "related": [
+      "Response6_5"
+    ],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/tables/TableS09_analysis.py",
+      "engine/code/analyses/response_6_5.py"
+    ],
+    "aliases": [
+      "Response6_5"
+    ],
+    "response_sections": [],
+    "shared_execution_group": "CMC_eA1C_6_5",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment.",
+    "analysis_scope": "Patched CMC inference: Age/Sex/BMI; body composition Age/Sex only; no general medication adjustment. Descriptive maps and unrelated methods unchanged."
+  },
+  {
+    "key": "TableS10",
+    "title": "Independent CMC correlations",
+    "path": "python/tables/TableS10_analysis.py",
+    "source_cells": [],
+    "inputs": [
+      "ref",
+      "cmc",
+      "independent_cmc_dir"
+    ],
+    "status": "historical_inputs_required",
+    "note": "User-selected 20260929 archived coordinates; ID/8-feature verification required; no refit. Original generation marker retained in provenance.",
+    "related": [
+      "Response4_9"
+    ],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/tables/TableS10_analysis.py",
+      "engine/code/analyses/response_4_9.py"
+    ],
+    "aliases": [
+      "Response4_9"
+    ],
+    "response_sections": [
+      "4-9"
+    ],
+    "shared_execution_group": "revision:4-9",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment."
+  },
+  {
+    "key": "TableS11",
+    "title": "Glycemia-adjusted partial correlations",
+    "path": "python/tables/TableS11_analysis.py",
+    "source_cells": [],
+    "inputs": [
+      "ref",
+      "cmc"
+    ],
+    "status": "source_available",
+    "note": " [CMC_MINIMAL_MEDICATION_V4] Original clinical/medication plus glycemic-coupling sensitivity retained",
+    "related": [
+      "Response4_11"
+    ],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/tables/TableS11_analysis.py",
+      "R/Sup08_TableS11__Response04_11_glycemic_coupling.R",
+      "R/Fig04EFG_Sup06ABC__Response04_10__00_prepare_data.R"
+    ],
+    "aliases": [
+      "Response4_11"
+    ],
+    "response_sections": [
+      "4-11"
+    ],
+    "shared_execution_group": "revision:4-11",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment.",
+    "analysis_scope": "Original clinical/medication plus glycemic-coupling sensitivity retained"
+  },
+  {
+    "key": "Response01_02",
+    "title": "Medication distributions",
+    "path": "python/reviewer/Response01_02_medication_distributions.py",
+    "source_cells": [],
+    "inputs": [
+      "ref",
+      "cmc"
+    ],
+    "status": "source_available",
+    "note": "Original reviewer statistics retained. Sup5E/F generated through their exact same manuscript entry points; oral-count violin export removed.",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/reviewer/Response01_02_medication_distributions.py",
+      "R/Fig03C_Sup05EF__Response01_02_medication_distribution.R",
+      "python/common/medication_panels.py"
+    ],
+    "aliases": [],
+    "response_sections": [
+      "1-2"
+    ],
+    "shared_execution_group": "revision:1-2",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment.",
+    "output_artifacts": [
+      "Sup05E",
+      "Sup05F"
+    ]
+  },
+  {
+    "key": "Response01_03",
+    "title": "EA1c versus OGTT",
+    "path": "python/reviewer/Response01_03_ea1c_versus_ogtt.py",
+    "source_cells": [],
+    "inputs": [
+      "ref",
+      "cmc"
+    ],
+    "status": "source_available",
+    "note": "계산 본문: engine/code/analyses 및 해당 R 파일; main/supp와 같은 분석은 한 번 실행하여 공유.",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/reviewer/Response01_03_ea1c_versus_ogtt.py",
+      "R/Response01_03__EA1c_OGTT_EHHR.R"
+    ],
+    "aliases": [],
+    "response_sections": [
+      "1-3"
+    ],
+    "shared_execution_group": "revision:1-3",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment."
+  },
+  {
+    "key": "Response01_04",
+    "title": "Medication adjustment",
+    "path": "python/reviewer/Response01_04_medication_adjustment.py",
+    "source_cells": [],
+    "inputs": [
+      "ref",
+      "cmc"
+    ],
+    "status": "source_available",
+    "note": "계산 본문: engine/code/analyses 및 해당 R 파일; main/supp와 같은 분석은 한 번 실행하여 공유. [CMC_MINIMAL_MEDICATION_V4] Reviewer-specific medication sensitivity: original Models 1/2/3 and drug-naive analysis retained",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/reviewer/Response01_04_medication_adjustment.py",
+      "engine/code/analyses/response_1_4.py"
+    ],
+    "aliases": [],
+    "response_sections": [
+      "1-4"
+    ],
+    "shared_execution_group": "revision:1-4",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment.",
+    "analysis_scope": "Reviewer-specific medication sensitivity: original Models 1/2/3 and drug-naive analysis retained"
+  },
+  {
+    "key": "Response03_02",
+    "title": "Adjusted clinical comparisons",
+    "path": "python/reviewer/Response03_02_adjusted_clinical_comparisons.py",
+    "source_cells": [],
+    "inputs": [
+      "cmc"
+    ],
+    "status": "source_available",
+    "note": "계산 본문: engine/code/analyses 및 해당 R 파일; main/supp와 같은 분석은 한 번 실행하여 공유. [CMC_MINIMAL_MEDICATION_V4] Patched CMC inference: Age/Sex/BMI; body composition Age/Sex only; no general medication adjustment. Descriptive maps and unrelated methods unchanged.",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/reviewer/Response03_02_adjusted_clinical_comparisons.py",
+      "engine/code/analyses/response_3_2.py"
+    ],
+    "aliases": [],
+    "response_sections": [
+      "3-2"
+    ],
+    "shared_execution_group": "Fig05",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment.",
+    "analysis_scope": "Patched CMC inference: Age/Sex/BMI; body composition Age/Sex only; no general medication adjustment. Descriptive maps and unrelated methods unchanged."
+  },
+  {
+    "key": "Response04_03",
+    "title": "TIR exclusion and ILR",
+    "path": "python/reviewer/Response04_03_tir_exclusion_and_ilr.py",
+    "source_cells": [],
+    "inputs": [
+      "ref",
+      "cmc"
+    ],
+    "status": "source_available",
+    "note": "계산 본문: engine/code/analyses 및 해당 R 파일; main/supp와 같은 분석은 한 번 실행하여 공유.",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/reviewer/Response04_03_tir_exclusion_and_ilr.py",
+      "R/Response04_03__01_TIR_ablation_fit.R",
+      "R/Response04_03__02_TIR_ablation_order.R",
+      "R/Response04_03__03_ILR_fit.R",
+      "R/Response04_03__04_ILR_order.R",
+      "engine/code/analyses/response_4_3.py"
+    ],
+    "aliases": [],
+    "response_sections": [
+      "4-3"
+    ],
+    "shared_execution_group": "revision:4-3",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment."
+  },
+  {
+    "key": "Response04_04",
+    "title": "Alternative representative metrics",
+    "path": "python/reviewer/Response04_04_alternative_representative_metrics.py",
+    "source_cells": [],
+    "inputs": [
+      "ref",
+      "cmc"
+    ],
+    "status": "original_method_unverified",
+    "note": "Alternative label-transfer/geometry analysis includes a newly specified implementation; domain-wise 5-fold x3 metric-selection source is missing.",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/reviewer/Response04_04_alternative_representative_metrics.py",
+      "R/Response04_04__01_alternative_metrics_fit.R",
+      "R/Response04_04__02_alternative_metrics_order.R",
+      "R/Response04_04__03_parameter_grid.R",
+      "R/Response04_04__04_selected_40_5_order.R",
+      "R/Response04_04__05_export_information_matrices.R",
+      "engine/code/analyses/response_4_4.py",
+      "engine/code/cgm_revision/alternative.py"
+    ],
+    "aliases": [],
+    "response_sections": [
+      "4-4"
+    ],
+    "shared_execution_group": "revision:4-4",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment."
+  },
+  {
+    "key": "Response04_06",
+    "title": "DDRTree dimensionality",
+    "path": "python/reviewer/Response04_06_ddrtree_dimensionality.py",
+    "source_cells": [],
+    "inputs": [
+      "ref",
+      "cmc"
+    ],
+    "status": "source_available",
+    "note": "계산 본문: engine/code/analyses 및 해당 R 파일; main/supp와 같은 분석은 한 번 실행하여 공유.",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/reviewer/Response04_06_ddrtree_dimensionality.py",
+      "engine/code/analyses/response_4_6.py"
+    ],
+    "aliases": [],
+    "response_sections": [
+      "4-6"
+    ],
+    "shared_execution_group": "revision:4-6",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment."
+  },
+  {
+    "key": "Response04_07",
+    "title": "Alternative embeddings GMM and null",
+    "path": "python/reviewer/Response04_07_alternative_embeddings_gmm_and_null.py",
+    "source_cells": [],
+    "inputs": [
+      "ref",
+      "cmc"
+    ],
+    "status": "source_available",
+    "note": "계산 본문: engine/code/analyses 및 해당 R 파일; main/supp와 같은 분석은 한 번 실행하여 공유.",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/reviewer/Response04_07_alternative_embeddings_gmm_and_null.py",
+      "R/TableS04__Response04_07D_null_DDRTree.R",
+      "engine/code/analyses/response_4_7.py"
+    ],
+    "aliases": [],
+    "response_sections": [
+      "4-7"
+    ],
+    "shared_execution_group": "revision:4-7",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment."
+  },
+  {
+    "key": "Response04_09",
+    "title": "Projection support and independent CMC",
+    "path": "python/reviewer/Response04_09_projection_support_and_independent_cmc.py",
+    "source_cells": [],
+    "inputs": [
+      "ref",
+      "cmc",
+      "independent_cmc_dir"
+    ],
+    "status": "historical_inputs_required",
+    "note": "User-selected 20260929 archived coordinates; ID/8-feature verification required; no refit. Original generation marker retained in provenance.",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/reviewer/Response04_09_projection_support_and_independent_cmc.py",
+      "engine/code/analyses/response_4_9.py"
+    ],
+    "aliases": [],
+    "response_sections": [
+      "4-9"
+    ],
+    "shared_execution_group": "revision:4-9",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment."
+  },
+  {
+    "key": "Response04_10",
+    "title": "IGI Matsuda plane and GAM",
+    "path": "python/reviewer/Response04_10_igi_matsuda_plane_and_gam.py",
+    "source_cells": [],
+    "inputs": [
+      "ref",
+      "cmc"
+    ],
+    "status": "source_available",
+    "note": "계산 본문: engine/code/analyses 및 해당 R 파일; main/supp와 같은 분석은 한 번 실행하여 공유. [CMC_MINIMAL_MEDICATION_V4] Age/Sex/BMI-adjusted models; no medication adjustment; raw scatter retained",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/reviewer/Response04_10_igi_matsuda_plane_and_gam.py",
+      "R/Fig04EFG_Sup06ABC__Response04_10__00_prepare_data.R",
+      "R/Fig04EFG__Response04_10A__01_IGI_Matsuda_plane.R",
+      "R/Fig04EFG__Response04_10A__02_IGI_Matsuda_statistics.R",
+      "R/Response04_10__04_branch_physiology_GAM.R",
+      "R/Sup06ABC__Response04_10B__03_snap_graph_GAM.R",
+      "R/Sup06ABC__Response04_10B__05_2D_GAM_models.R"
+    ],
+    "aliases": [],
+    "response_sections": [
+      "4-10"
+    ],
+    "shared_execution_group": "revision:4-10",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment.",
+    "analysis_scope": "Age/Sex/BMI-adjusted models; no medication adjustment; raw scatter retained"
+  },
+  {
+    "key": "Response04_11",
+    "title": "Glycemic mathematical coupling",
+    "path": "python/reviewer/Response04_11_glycemic_mathematical_coupling.py",
+    "source_cells": [],
+    "inputs": [
+      "ref",
+      "cmc"
+    ],
+    "status": "source_available",
+    "note": "계산 본문: engine/code/analyses 및 해당 R 파일; main/supp와 같은 분석은 한 번 실행하여 공유. [CMC_MINIMAL_MEDICATION_V4] Original clinical/medication plus glycemic-coupling sensitivity retained",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/reviewer/Response04_11_glycemic_mathematical_coupling.py",
+      "R/Sup08_TableS11__Response04_11_glycemic_coupling.R",
+      "R/Fig04EFG_Sup06ABC__Response04_10__00_prepare_data.R"
+    ],
+    "aliases": [],
+    "response_sections": [
+      "4-11"
+    ],
+    "shared_execution_group": "revision:4-11",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment.",
+    "analysis_scope": "Original clinical/medication plus glycemic-coupling sensitivity retained"
+  },
+  {
+    "key": "Response04_13",
+    "title": "Seven predictive representations",
+    "path": "python/reviewer/Response04_13_seven_predictive_representations.py",
+    "source_cells": [],
+    "inputs": [
+      "ref",
+      "cmc"
+    ],
+    "status": "cross_sectional_numerically_checked",
+    "note": "Cross-sectional seven-panel comparison checked against reported table; per-run numerical audit exported. CREDO clinical-change comparison remains pending.",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/reviewer/Response04_13_seven_predictive_representations.py",
+      "engine/code/cgm_revision/comparators.py"
+    ],
+    "aliases": [],
+    "response_sections": [
+      "4-13"
+    ],
+    "shared_execution_group": "revision:4-13",
+    "verification": "Supplied CMC data, 5-fold x 10 repeats tested; see reported_table_comparison.csv for residual differences."
+  },
+  {
+    "key": "Response06_03",
+    "title": "Drug-naive sensitivity",
+    "path": "python/reviewer/Response06_03_drug_naive_sensitivity.py",
+    "source_cells": [],
+    "inputs": [
+      "ref",
+      "cmc"
+    ],
+    "status": "source_available",
+    "note": "계산 본문: engine/code/analyses 및 해당 R 파일; main/supp와 같은 분석은 한 번 실행하여 공유. [CMC_MINIMAL_MEDICATION_V4] Reviewer-specific medication sensitivity: original Models 1/2/3 and drug-naive analysis retained",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/reviewer/Response06_03_drug_naive_sensitivity.py",
+      "R/Response06_03__drug_naive_sensitivity.R"
+    ],
+    "aliases": [],
+    "response_sections": [
+      "6-3"
+    ],
+    "shared_execution_group": "revision:6-3",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment.",
+    "analysis_scope": "Reviewer-specific medication sensitivity: original Models 1/2/3 and drug-naive analysis retained"
+  },
+  {
+    "key": "Response06_05",
+    "title": "Within-phenotype CGM-derived eA1c strata",
+    "path": "python/reviewer/Response06_05_within_phenotype_a1c.py",
+    "source_cells": [],
+    "inputs": [
+      "cmc"
+    ],
+    "status": "source_available",
+    "note": "현재 Session.root의 CMC-only 6-5 코드를 직접 실행; 저장된 eA1C 사용, REF 수식 검증 없음. [CMC_MINIMAL_MEDICATION_V4] Patched CMC inference: Age/Sex/BMI; body composition Age/Sex only; no general medication adjustment. Descriptive maps and unrelated methods unchanged.",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/reviewer/Response06_05_within_phenotype_a1c.py",
+      "engine/code/analyses/response_6_5.py"
+    ],
+    "aliases": [],
+    "response_sections": [],
+    "shared_execution_group": "CMC_eA1C_6_5",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment.",
+    "analysis_scope": "Patched CMC inference: Age/Sex/BMI; body composition Age/Sex only; no general medication adjustment. Descriptive maps and unrelated methods unchanged."
+  },
+  {
+    "key": "Response06_06",
+    "title": "Continuous eA1c",
+    "path": "python/reviewer/Response06_06_continuous_ea1c.py",
+    "source_cells": [],
+    "inputs": [
+      "ref"
+    ],
+    "status": "source_available",
+    "note": "계산 본문: engine/code/analyses 및 해당 R 파일; main/supp와 같은 분석은 한 번 실행하여 공유.",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/reviewer/Response06_06_continuous_ea1c.py",
+      "engine/code/analyses/response_6_6.py"
+    ],
+    "aliases": [],
+    "response_sections": [
+      "6-6"
+    ],
+    "shared_execution_group": "Sup04A",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment."
+  },
+  {
+    "key": "Response03_04",
+    "title": "Statin use and LDL adjustment",
+    "path": "python/reviewer/Response03_04_statin_LDL.py",
+    "source_cells": [],
+    "inputs": [
+      "cmc"
+    ],
+    "status": "source_available",
+    "note": "Code_availability/02_revision cell17. statin 0/1/2 코드 의미 보존.",
+    "related": [],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/reviewer/Response03_04_statin_LDL.py"
+    ],
+    "aliases": [],
+    "response_sections": [],
+    "shared_execution_group": "Response03_04",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment."
+  },
+  {
+    "key": "Response06_04",
+    "title": "Overall phenotype comparisons",
+    "path": "python/reviewer/Response06_04_overall_comparisons.py",
+    "source_cells": [],
+    "inputs": [
+      "cmc"
+    ],
+    "status": "source_available",
+    "note": " [CMC_MINIMAL_MEDICATION_V4] Patched CMC inference: Age/Sex/BMI; body composition Age/Sex only; no general medication adjustment. Descriptive maps and unrelated methods unchanged.",
+    "related": [
+      "S7_S8_Sup05DG"
+    ],
+    "owner": "제공 코드에서 연결",
+    "implementation_paths": [
+      "python/reviewer/Response06_04_overall_comparisons.py",
+      "engine/code/analyses/response_6_4.py"
+    ],
+    "aliases": [],
+    "response_sections": [
+      "6-4"
+    ],
+    "shared_execution_group": "S7_S8_Sup05DG",
+    "verification": "Source/connection audited; full numerical reproduction not verified in this environment.",
+    "analysis_scope": "Patched CMC inference: Age/Sex/BMI; body composition Age/Sex only; no general medication adjustment. Descriptive maps and unrelated methods unchanged."
+  },
+  {
+    "key": "TableS07",
+    "title": "Phenotype characteristics",
+    "path": "python/tables/TableS07_export.py",
+    "inputs": [
+      "cmc"
+    ],
+    "status": "source_available",
+    "aliases": [],
+    "response_sections": [],
+    "implementation_paths": [
+      "python/tables/TableS07_export.py"
+    ],
+    "shared_execution_group": "TableS07",
+    "note": "S7_S8_Sup05DG의 원래 29-test/30-test 결과를 독립 표 폴더로 내보냄."
+  },
+  {
+    "key": "TableS08",
+    "title": "Summary of phenotype comparisons",
+    "path": "python/tables/TableS08_export.py",
+    "inputs": [
+      "cmc"
+    ],
+    "status": "source_available",
+    "aliases": [],
+    "response_sections": [],
+    "implementation_paths": [
+      "python/tables/TableS08_export.py"
+    ],
+    "shared_execution_group": "TableS08",
+    "note": "S7_S8_Sup05DG의 원래 29-test/30-test 결과를 독립 표 폴더로 내보냄."
+  },
+  {
+    "key": "Sup10B",
+    "path": "python/supplement/Sup10B_HbA1c_only.py",
+    "title": "FBS/OGTT-defined paired pseudotime",
+    "status": "external_runtime",
+    "inputs": [],
+    "shared_execution_group": "Sup10B",
+    "implementation_paths": [],
+    "note": "Author-selected original CREDO-K workflow is in notebooks/03_CREDOK_original.ipynb. FBS AND OGTT definition; original Wilcoxon calls retained. The newer HbA1c-specific Session route is not used.",
+    "aliases": [],
+    "input_alternatives": [],
+    "verification": "Original source preserved; full numerical reproduction not established in this packaging environment."
+  },
+  {
+    "key": "Sup10C",
+    "path": "python/supplement/Sup10C_HbA1c_only.py",
+    "title": "FBS/OGTT-defined phenotype proportions",
+    "status": "external_runtime",
+    "inputs": [],
+    "shared_execution_group": "Sup10C",
+    "implementation_paths": [],
+    "note": "Author-selected original CREDO-K workflow is in notebooks/03_CREDOK_original.ipynb. FBS AND OGTT definition; original Wilcoxon calls retained. The newer HbA1c-specific Session route is not used.",
+    "aliases": [],
+    "input_alternatives": [],
+    "verification": "Original source preserved; full numerical reproduction not established in this packaging environment."
+  },
+  {
+    "key": "Sup10BC",
+    "path": "python/supplement/Sup10BC_HbA1c_only.py",
+    "title": "FBS/OGTT-defined paired pseudotime and phenotype proportions",
+    "status": "external_runtime",
+    "inputs": [],
+    "shared_execution_group": "Sup10BC",
+    "implementation_paths": [],
+    "note": "Author-selected original CREDO-K workflow is in notebooks/03_CREDOK_original.ipynb. FBS AND OGTT definition; original Wilcoxon calls retained. The newer HbA1c-specific Session route is not used.",
+    "aliases": [],
+    "input_alternatives": [],
+    "verification": "Original source preserved; full numerical reproduction not established in this packaging environment."
+  },
+  {
+    "key": "FinalSup05A",
+    "title": "Supplementary Fig. 5A: projected CMC participants without recorded medication",
+    "path": "python/supplement/Sup05A_no_recorded_medication_map.py",
+    "inputs": [
+      "ref",
+      "cmc"
+    ],
+    "status": "source_available",
+    "note": "",
+    "shared_execution_group": "FinalSup05A",
+    "implementation_paths": [
+      "python/supplement/Sup05A_no_recorded_medication_map.py",
+      "python/common/visibility_maps.py"
+    ],
+    "response_sections": []
+  },
+  {
+    "key": "Table02",
+    "title": "CMC baseline characteristics by clinical glycemic status",
+    "path": "python/tables/Table02_source_needed.py",
+    "source_cells": [],
+    "inputs": [
+      "table02_cmc"
+    ],
+    "status": "source_available",
+    "note": "Unchanged 1 December v2 code. Reads OHA_Count and displays Medication_Count. Final numeric equivalence is unverified.",
+    "related": [],
+    "owner": "담당 확인 필요",
+    "implementation_paths": [
+      "python/tables/Table02_source_needed.py"
+    ],
+    "aliases": [],
+    "response_sections": [],
+    "shared_execution_group": "Table02",
+    "verification": "Restored byte-for-byte; syntax checked; study data not rerun."
+  },
+  {
+    "key": "Table03",
+    "title": "CMC baseline by phenotype",
+    "path": "python/tables/Table03_source_needed.py",
+    "source_cells": [],
+    "inputs": [
+      "cmc"
+    ],
+    "status": "source_available",
+    "note": "Unchanged 1 December v2 code. Reads OHA_Count and displays Medication_Count. Final numeric equivalence is unverified.",
+    "related": [],
+    "owner": "담당 확인 필요",
+    "implementation_paths": [
+      "python/tables/Table03_source_needed.py"
+    ],
+    "aliases": [],
+    "response_sections": [],
+    "shared_execution_group": "Table03",
+    "verification": "Restored byte-for-byte; syntax checked; study data not rerun."
+  }
+]

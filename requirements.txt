@@ -1,0 +1,10 @@
+numpy
+pandas
+scipy>=1.13
+matplotlib>=3.6
+statsmodels
+patsy
+pillow
+scikit-learn
+seaborn
+pymupdf>=1.22
