@@ -1669,7 +1669,7 @@
       "cmc"
     ],
     "status": "cross_sectional_numerically_checked",
-    "note": "Cross-sectional seven-panel comparison checked against reported table; per-run numerical audit exported. CREDO clinical-change comparison remains pending.",
+    "note": "CMC 4-13A seven-panel comparison; per-run audit exported. CREDO-K 4-13B is a separate explicit-path CLI documented in python/reviewer/README.md.",
     "related": [],
     "owner": "제공 코드에서 연결",
     "implementation_paths": [

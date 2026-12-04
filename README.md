@@ -1,8 +1,8 @@
 # CGM heterogeneity analysis
 
-**Source snapshot: 3 December 2026.** See [coverage](COVERAGE.md) and
+**Source snapshot: 3 December 2026, with the archived CREDO-K 4-13B workflow added on 4 December 2026.** See [coverage](COVERAGE.md) and
 [validation](VALIDATION.txt) before interpreting the scope of this package.
-The reviewer and GitHub packages use the same source tree. Neither includes
+This reviewer archive includes the recovered 4-13B workflow; availability in a public snapshot depends on the version released. It does not include
 participant data, fitted participant-level reference objects, app data or
 deployment credentials.
 
@@ -45,7 +45,7 @@ python longitudinal/run.py VISITS.csv LABELS.csv PRIVATE_OUTPUT --definition pri
 The map export writes one PDF and one 600 dpi TIFF per panel, does not fit a
 model and leaves Fig. 6C unchanged. For the paired sensitivity run, use
 `--definition hba1c` with the approved independent label column. Run Response
-entry points as described in [their index](python/reviewer/README.md).
+entry points as described in [their index](python/reviewer/README.md), including the separate CREDO-K 4-13B runner and its private input requirements.
 
 The workbench uses `config/artifacts.json` and `config/plot_style.json`.
 Copy `config/project.example.json` to a private local project configuration

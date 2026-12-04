@@ -1,5 +1,5 @@
-"""Response 4-13: verified cross-sectional comparator, clinical follow-up pending.
-Original algorithm retained in comparators.py. No delta-TIR substitute is run.
+"""Response 4-13: CMC cross-sectional comparison (4-13A).
+The CREDO-K clinical-change comparison (4-13B) has a separate explicit-path CLI.
 """
 from pathlib import Path
 import json
@@ -44,9 +44,9 @@ def run_cross_sectional(data,target,seed):
        'reported_28_SD_matching_4dp':int(audit.SD_matches_4dp.sum()),
        'maximum_absolute_mean_difference':float(audit.difference.abs().max()),
        'original_generation_provenance':'cross-sectional algorithm numerically compared with reported table; exact historical execution environment unverified',
-       'credo_clinical_response_status':'pending original paired delta HbA1c/IGI/DI data and generator; not replaced with delta TIR'}
+       'credo_clinical_response_status':'standalone 4-13B runner included; requires approved Visit 1 CGM and paired clinical changes plus the original seed'}
     (target/'SCOPE_AND_REPRODUCTION.json').write_text(json.dumps(specification,indent=2))
     print('Cross-sectional table saved:',out,flush=True)
     print('4-decimal mean matches:',int(audit.mean_matches_4dp.sum()),'/ 28; max absolute difference:',float(audit.difference.abs().max()))
-    print('CREDO-K clinical change comparison remains pending; no delta-TIR substitution was run.')
+    print('For the separate CREDO-K 4-13B analysis, see python/reviewer/README.md.')
     return result

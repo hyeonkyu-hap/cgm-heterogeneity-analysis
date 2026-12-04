@@ -18,7 +18,8 @@ must point to authorized storage outside the repository.
 | 4-7 | Response04_07 and comparison/null code in `engine/code/analyses/` and `R/`. |
 | 4-9 | `Response04_09_fit_independent_CMC.R` and downstream projection/independent comparison in `engine/code/analyses/response_4_9.py`. |
 | 4-10, 4-11 | Response04_* here; shared R, main and supplementary files. |
-| 4-13 | Response04_13 adapter and `engine/code/cgm_revision/response413_scope.py`. |
+| 4-13A | CMC: Response04_13 adapter and `engine/code/cgm_revision/response413_scope.py`; seven representations, fivefold CV × 10. |
+| 4-13B | CREDO-K: `Response04_13B_credo_clinical_response.py`; five representations plus training-fold mean, fourfold CV × 10. |
 | 4-14 | `Response04_14_IGLU_metrics.R`, original Shiny projection app; see `reference/` for cohort batch metrics. |
 | 6-3–6-6 | Response06_* here; shared R/Python results and manuscript adapters. |
 
@@ -49,6 +50,48 @@ Rscript python/reviewer/Response04_09_fit_independent_CMC.R PREPARED_CMC_INPUT.c
   into a private folder with approved `ref_umap.csv`. The live deployment
   was not reproduced or certified. Supports the original Libre and Korean CSV
   formats documented in the code.
+
+### Response 4-13B: CREDO-K clinical change
+
+Use the original approved `baseline_CGM_with_paired_OGTT_response.csv`
+(one row per participant), in its original row order, and the original
+notebook's `CONFIG.seed` (an integer). For exact reproduction use the
+original numerical environment. If the archived joined file is unavailable,
+first recreate it privately from the approved workbook and mapped CGM file:
+
+```sh
+python python/reviewer/Response04_13B_prepare_private_input.py --ogtt APPROVED_OGTT.xlsx --cgm APPROVED_MAPPED_VISITS.csv --output PRIVATE_BASELINE_AND_CHANGES.csv
+```
+
+The workbook uses sheets `baseline` (clinical Visit 1) and `12wk` (clinical
+Visit 5, corresponding to CGM V3), with ordered glucose/insulin columns for
+0, 30, 60, 90 and 120 minutes. The preparation step keeps CGM visit rank 1.
+The CREDO-K analysis uses the signed, untransformed change V3 minus V1.
+DI is IGI × Matsuda index, and HbA1c change is in percentage points.
+The preparation script needs openpyxl (`requirements-source.txt`). Its output
+contains participant-level data and must remain in approved private storage.
+
+Run the model comparison from the archive root after replacing
+`ORIGINAL_SEED` with the value of `CONFIG.seed`:
+
+```sh
+python python/reviewer/Response04_13B_credo_clinical_response.py \
+  --input PRIVATE_BASELINE_AND_CHANGES.csv --output NEW_PRIVATE_OUTPUT_DIR \
+  --seed ORIGINAL_SEED --reference python/reviewer/Response04_13B_archived_aggregate_rmse.csv
+```
+
+Use a new output directory; the runner does not overwrite an existing run.
+The five ridge regressions and the training-fold mean benchmark use identical
+splits and the same 24 participants. Scaling, PCA and state encoding are
+fitted in training folds only. Results are mean ± SD across ten repeated
+out-of-fold RMSE estimates, not confidence intervals. The optional reference
+checks four-decimal agreement with 24 archived aggregate rows, including the
+benchmark; the response table presents 20 non-benchmark rows. The runner
+exports aggregate results only. The package includes no participant data.
+
+These are **Visit 1 CGM profiles**; the runner does not verify whether every
+reading used in a Visit 1 summary preceded initiation of the diet. This is a
+separate exploratory analysis from the CMC 4-13A prediction comparison.
 
 Repository origin for 3-5, 4-4 diagnostic and 4-14:
 https://github.com/moontae26-boop/cgm-heterogeneity-analysis . The current

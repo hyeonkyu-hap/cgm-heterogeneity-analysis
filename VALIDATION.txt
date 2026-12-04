@@ -16,3 +16,10 @@ it could not be rerun in the current environment (statsmodels not installed).
 The batch IGLU script preserves the supplier's metric definitions and output
 columns; file paths are now arguments. R/IGLU execution, live app deployment,
 and rerunning participant-level manuscript results were not verified.
+
+4 December 2026 update: the CREDO-K Response 4-13B workflow was recovered
+from the archived notebook cells. Private workbook/CGM assembly and model runner
+were exercised with synthetic data. The 20 reported RMSE pairs were checked
+against the archived aggregate output as printed; the clinical dataset was not
+rerun. The only newly shipped numerical data are the aggregate RMSE targets.
+

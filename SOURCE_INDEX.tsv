@@ -179,3 +179,6 @@ requirements.txt	Shared or documentation
 tests/smoke_test.py	Synthetic validation	
 tests/test_metric_clustering.py	Synthetic validation	
 tests/test_visibility.py	Synthetic validation	
+python/reviewer/Response04_13B_credo_clinical_response.py	Reviewer response	Response 4-13B (standalone)
+python/reviewer/Response04_13B_prepare_private_input.py	Reviewer response	Response 4-13B (standalone)
+python/reviewer/Response04_13B_archived_aggregate_rmse.csv	Reviewer response	Response 4-13B (standalone)
